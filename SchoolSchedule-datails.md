@@ -1,0 +1,1 @@
+It'll be a WinForm app which can work with schedule database. There you can add new lessons or diplay group schedule and so on.
